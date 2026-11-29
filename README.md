@@ -20,4 +20,7 @@ GUVI HCL Java capstone project.
 - Seeded demo data on first run
 - Responsive dashboards per role
 
-## Project Structure
+9 automated tests (JUnit 5 + Spring Boot Test, H2 in-memory DB):
+context loads, user registration (password hashing, duplicate email),
+User/Product repositories, and role-based security access.
+
